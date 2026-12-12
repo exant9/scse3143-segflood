@@ -1,0 +1,67 @@
+Eleven three-mode QNX log sets passed Check-Logs.py. The main series consists of the five 100-sample batches only. The folder submission-build-qnx-12 holds the original cross-build check. The folder review-qnx-12 contains the standard build after the optional CPU probes were added.
+
+evidence/fiyandha/qnx-100
+baseline RESULT samples=100 torn=33 deadline_misses=33 alerts=0 max_response_ms=66.190
+lock-only RESULT samples=100 torn=0 deadline_misses=33 alerts=33 max_response_ms=65.058
+resolved RESULT samples=100 torn=0 deadline_misses=0 alerts=33 max_response_ms=5.197
+
+evidence/fiyandha/qnx-12
+baseline RESULT samples=12 torn=4 deadline_misses=4 alerts=0 max_response_ms=50.683
+lock-only RESULT samples=12 torn=0 deadline_misses=4 alerts=4 max_response_ms=51.898
+resolved RESULT samples=12 torn=0 deadline_misses=0 alerts=4 max_response_ms=3.796
+
+evidence/mohammed/20261212-063014-qnx-100
+baseline RESULT samples=100 torn=33 deadline_misses=33 alerts=0 max_response_ms=50.714
+lock-only RESULT samples=100 torn=0 deadline_misses=33 alerts=33 max_response_ms=51.422
+resolved RESULT samples=100 torn=0 deadline_misses=0 alerts=33 max_response_ms=3.157
+
+evidence/mohammed/20261212-063014-qnx-12
+baseline RESULT samples=12 torn=4 deadline_misses=4 alerts=0 max_response_ms=49.003
+lock-only RESULT samples=12 torn=0 deadline_misses=4 alerts=4 max_response_ms=48.960
+resolved RESULT samples=12 torn=0 deadline_misses=0 alerts=4 max_response_ms=3.023
+
+evidence/mohammed/20261212-063014-qnx-500/batch1
+baseline RESULT samples=100 torn=33 deadline_misses=33 alerts=0 max_response_ms=49.968
+lock-only RESULT samples=100 torn=0 deadline_misses=33 alerts=33 max_response_ms=51.291
+resolved RESULT samples=100 torn=0 deadline_misses=0 alerts=33 max_response_ms=3.150
+
+evidence/mohammed/20261212-063014-qnx-500/batch2
+baseline RESULT samples=100 torn=33 deadline_misses=33 alerts=0 max_response_ms=49.738
+lock-only RESULT samples=100 torn=0 deadline_misses=33 alerts=33 max_response_ms=50.234
+resolved RESULT samples=100 torn=0 deadline_misses=0 alerts=33 max_response_ms=3.150
+
+evidence/mohammed/20261212-063014-qnx-500/batch3
+baseline RESULT samples=100 torn=33 deadline_misses=33 alerts=0 max_response_ms=50.764
+lock-only RESULT samples=100 torn=0 deadline_misses=33 alerts=33 max_response_ms=50.321
+resolved RESULT samples=100 torn=0 deadline_misses=0 alerts=33 max_response_ms=3.150
+
+evidence/mohammed/20261212-063014-qnx-500/batch4
+baseline RESULT samples=100 torn=33 deadline_misses=33 alerts=0 max_response_ms=50.227
+lock-only RESULT samples=100 torn=0 deadline_misses=33 alerts=33 max_response_ms=50.349
+resolved RESULT samples=100 torn=0 deadline_misses=0 alerts=33 max_response_ms=3.150
+
+evidence/mohammed/20261212-063014-qnx-500/batch5
+baseline RESULT samples=100 torn=33 deadline_misses=33 alerts=0 max_response_ms=51.244
+lock-only RESULT samples=100 torn=0 deadline_misses=33 alerts=33 max_response_ms=49.711
+resolved RESULT samples=100 torn=0 deadline_misses=0 alerts=33 max_response_ms=3.148
+
+evidence/review-qnx-12
+baseline RESULT samples=12 torn=4 deadline_misses=4 alerts=0 max_response_ms=50.178
+lock-only RESULT samples=12 torn=0 deadline_misses=4 alerts=4 max_response_ms=49.930
+resolved RESULT samples=12 torn=0 deadline_misses=0 alerts=4 max_response_ms=3.600
+
+evidence/submission-build-qnx-12
+baseline RESULT samples=12 torn=4 deadline_misses=4 alerts=0 max_response_ms=52.609
+lock-only RESULT samples=12 torn=0 deadline_misses=4 alerts=4 max_response_ms=50.351
+resolved RESULT samples=12 torn=0 deadline_misses=0 alerts=4 max_response_ms=3.183
+
+Separate resolved profiling run on Fiyandha’s VM
+RESULT samples=100 torn=0 deadline_misses=0 alerts=33 max_response_ms=6.262
+Task             P  Jobs      Mean ns     Max ns
+actuator        24   100      5778.24      25012
+archiver        12    33   3192036.94    6238611
+broker          10   100     63908.39    2300600
+dispatcher      10   100    149898.74    2637212
+load            18    33  45137012.30   46274713
+observer        10   100     50266.60     729952
+sensor          16   100      1853.00       5192

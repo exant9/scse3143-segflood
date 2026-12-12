@@ -1,0 +1,29 @@
+
+Flood warning SIL | resolved | QNX FIFO
+Period=200 ms | response deadline=20 ms | edge -> broker -> observer
+sample water rain seq-begin seq-end  lock-ms   resp-ms   data        deadline  action
+     1    36   13         1       1    0.000     0.017   OK          OK        MONITOR
+  mono_ns=111926594805,111926611292,111926611475,111926611588
+     2    37   14         2       2    0.001     0.035   OK          OK        MONITOR
+  mono_ns=112127338204,112127372184,112127372761,112127372955
+     3    95   42         3       3    3.034     3.083   OK          OK        FLOOD ALERT
+  mono_ns=112327232571,112327281087,112330315095,112330315859
+     4    39   16         4       4    0.001     0.101   OK          OK        MONITOR
+  mono_ns=112527157271,112527257334,112527257954,112527258433
+     5    40   17         5       5    0.000     0.033   OK          OK        MONITOR
+  mono_ns=112728299259,112728331261,112728331575,112728331767
+     6    98   42         6       6    3.033     3.073   OK          OK        FLOOD ALERT
+  mono_ns=112926560006,112926599066,112929631925,112929632668
+     7    42   19         7       7    0.000     0.034   OK          OK        MONITOR
+  mono_ns=113126760998,113126794886,113126795173,113126795357
+     8    43   20         8       8    0.000     0.033   OK          OK        MONITOR
+  mono_ns=113326577978,113326610417,113326610683,113326610901
+     9   101   42         9       9    3.023     3.041   OK          OK        FLOOD ALERT
+  mono_ns=113526136403,113526154137,113529176946,113529177650
+    10    45   12        10      10    0.000     0.032   OK          OK        MONITOR
+  mono_ns=113727590859,113727622810,113727623032,113727623226
+    11    46   13        11      11    0.000     0.032   OK          OK        MONITOR
+  mono_ns=113927082738,113927114682,113927114983,113927115195
+    12    92   42        12      12    3.033     3.080   OK          OK        FLOOD ALERT
+  mono_ns=114126914673,114126960680,114129993721,114129994381
+RESULT samples=12 torn=0 deadline_misses=0 alerts=4 max_response_ms=3.083

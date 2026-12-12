@@ -1,0 +1,28 @@
+# Local history, credentials and non-project exports
+.agent-history/
+ChatExport_*/
+screenshots/
+submission_archive/
+reference_originals/
+.qnx/
+.ssh/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.zip
+*.mp4
+
+# Builds and local runs
+/flood_demo
+/flood_profile
+/flood_demo_host
+/flood_demo_host_fifo
+/*.log
+/*.kev
+/*.cpu.csv
+/pooled-*.csv
+*.o
+*.exe
+__pycache__/

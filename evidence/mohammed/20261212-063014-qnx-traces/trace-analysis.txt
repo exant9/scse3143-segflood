@@ -1,0 +1,26 @@
+## baseline: evidence/mohammed/20261212-063014-qnx-traces/baseline.decoded.txt
+edge pid 3391514; roles: tid 1=dispatcher (base 10), tid 2=sensor (base 16), tid 3=archiver (base 12), tid 4=load (base 18), tid 5=actuator (base 24)
+tracelogger DROPPED markers in this trace: 4
+archiver events at priority 24 (inheritance boost) in the whole trace: 0
+actuator MUTEX blocks: 4; first edge thread to run while the actuator waits: load@18 x4; blocks with archiver boosted to 24: 0
+First block, edge-process thread events in the first 5 ms (time relative to the actuator entering MUTEX):
+  +    0.000 ms  THMUTEX    actuator   (tid 5) priority 24   <-- actuator blocked on the ring mutex
+  +    0.000 ms  THRUNNING  load       (tid 4) priority 18   <-- medium load takes the CPU while the lock owner waits
+
+## lock-only: evidence/mohammed/20261212-063014-qnx-traces/lock-only.decoded.txt
+edge pid 3440666; roles: tid 1=dispatcher (base 10), tid 2=sensor (base 16), tid 3=archiver (base 12), tid 4=load (base 18), tid 5=actuator (base 24)
+tracelogger DROPPED markers in this trace: 4
+archiver events at priority 24 (inheritance boost) in the whole trace: 0
+actuator MUTEX blocks: 4; first edge thread to run while the actuator waits: load@18 x4; blocks with archiver boosted to 24: 0
+First block, edge-process thread events in the first 5 ms (time relative to the actuator entering MUTEX):
+  +    0.000 ms  THMUTEX    actuator   (tid 5) priority 24   <-- actuator blocked on the ring mutex
+  +    0.000 ms  THRUNNING  load       (tid 4) priority 18   <-- medium load takes the CPU while the lock owner waits
+
+## resolved: evidence/mohammed/20261212-063014-qnx-traces/resolved.decoded.txt
+edge pid 3489818; roles: tid 1=dispatcher (base 10), tid 2=sensor (base 16), tid 3=archiver (base 12), tid 4=load (base 18), tid 5=actuator (base 24)
+tracelogger DROPPED markers in this trace: 4
+archiver events at priority 24 (inheritance boost) in the whole trace: 8
+actuator MUTEX blocks: 4; first edge thread to run while the actuator waits: archiver@24 x4; blocks with archiver boosted to 24: 4
+First block, edge-process thread events in the first 5 ms (time relative to the actuator entering MUTEX):
+  +    0.000 ms  THMUTEX    actuator   (tid 5) priority 24   <-- actuator blocked on the ring mutex
+  +    0.000 ms  THRUNNING  archiver   (tid 3) priority 24   <-- archiver running at inherited priority 24

@@ -1,0 +1,29 @@
+
+Flood warning SIL | baseline | QNX FIFO
+Period=200 ms | response deadline=20 ms | edge -> broker -> observer
+sample water rain seq-begin seq-end  lock-ms   resp-ms   data        deadline  action
+     1    36   13         1       1    0.000     0.013   OK          OK        MONITOR
+  mono_ns=139483385643,139483397939,139483398050,139483398210
+     2    37   14         2       2    0.000     0.011   OK          OK        MONITOR
+  mono_ns=139684657644,139684667860,139684667971,139684668192
+     3    95    0         3       0   48.159    48.174   TORN        MISS      SUPPRESS
+  mono_ns=139883266231,139883280747,139931440034,139931440466
+     4    39   16         4       4    0.000     0.009   OK          OK        MONITOR
+  mono_ns=140083101578,140083110287,140083110368,140083110478
+     5    40   17         5       5    0.000     0.010   OK          OK        MONITOR
+  mono_ns=140283272338,140283281992,140283282072,140283282203
+     6    98    0         6       0   48.988    49.003   TORN        MISS      SUPPRESS
+  mono_ns=140483164623,140483178818,140532166677,140532167209
+     7    42   19         7       7    0.000     0.010   OK          OK        MONITOR
+  mono_ns=140684984882,140684994506,140684994857,140684994988
+     8    43   20         8       8    0.000     0.010   OK          OK        MONITOR
+  mono_ns=140883470813,140883480467,140883480547,140883480678
+     9   101   13         9       1   48.844    48.860   TORN        MISS      SUPPRESS
+  mono_ns=141084135978,141084151428,141132995504,141132995936
+    10    45   12        10      10    0.000     0.010   OK          OK        MONITOR
+  mono_ns=141284331008,141284340842,141284340923,141284341074
+    11    46   13        11      11    0.000     0.010   OK          OK        MONITOR
+  mono_ns=141484207391,141484216774,141484216854,141484216975
+    12    92   16        12       4   48.163    48.199   TORN        MISS      SUPPRESS
+  mono_ns=141683931264,141683967207,141732130090,141732130662
+RESULT samples=12 torn=4 deadline_misses=4 alerts=0 max_response_ms=49.003

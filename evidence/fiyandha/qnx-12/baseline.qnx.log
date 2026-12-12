@@ -1,0 +1,29 @@
+
+Flood warning SIL | baseline | QNX FIFO
+Period=200 ms | response deadline=20 ms | edge -> broker -> observer
+sample water rain seq-begin seq-end  lock-ms   resp-ms   data        deadline  action
+     1    36   13         1       1    0.000     0.019   OK          OK        MONITOR
+  mono_ns=40616084489,40616103117,40616103391,40616103496
+     2    37   14         2       2    0.000     0.014   OK          OK        MONITOR
+  mono_ns=40816943595,40816957412,40816957550,40816957660
+     3    95    0         3       0   48.834    48.876   TORN        MISS      SUPPRESS
+  mono_ns=41017789468,41017829381,41066663840,41066665371
+     4    39   16         4       4    0.001     0.032   OK          OK        MONITOR
+  mono_ns=41217290271,41217321312,41217321846,41217322071
+     5    40   17         5       5    0.000     0.024   OK          OK        MONITOR
+  mono_ns=41417179461,41417203219,41417203517,41417203740
+     6    98    0         6       0   49.764    49.782   TORN        MISS      SUPPRESS
+  mono_ns=41616276136,41616292958,41666056902,41666058028
+     7    42   19         7       7    0.001     0.030   OK          OK        MONITOR
+  mono_ns=41817210726,41817239731,41817240392,41817240709
+     8    43   20         8       8    0.000     0.029   OK          OK        MONITOR
+  mono_ns=42016886409,42016914584,42016914906,42016915132
+     9   101   13         9       1   50.661    50.683   TORN        MISS      SUPPRESS
+  mono_ns=42216210804,42216231282,42266892143,42266893561
+    10    45   12        10      10    0.000     0.031   OK          OK        MONITOR
+  mono_ns=42417386627,42417416801,42417417162,42417417454
+    11    46   13        11      11    0.001     0.125   OK          OK        MONITOR
+  mono_ns=42616594982,42616718802,42616719431,42616720017
+    12    92   16        12       4   48.712    48.753   TORN        MISS      SUPPRESS
+  mono_ns=42817343577,42817383560,42866095407,42866096894
+RESULT samples=12 torn=4 deadline_misses=4 alerts=0 max_response_ms=50.683

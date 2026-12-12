@@ -1,0 +1,29 @@
+
+Flood warning SIL | resolved | QNX FIFO
+Period=200 ms | response deadline=20 ms | edge -> broker -> observer
+sample water rain seq-begin seq-end  lock-ms   resp-ms   data        deadline  action
+     1    36   13         1       1    0.000     0.029   OK          OK        MONITOR
+  mono_ns=45578003421,45578032017,45578032332,45578032565
+     2    37   14         2       2    0.000     0.026   OK          OK        MONITOR
+  mono_ns=45777893430,45777918664,45777918964,45777919172
+     3    95   42         3       3    3.024     3.058   OK          OK        FLOOD ALERT
+  mono_ns=45977834329,45977867621,45980891870,45980892486
+     4    39   16         4       4    0.001     0.025   OK          OK        MONITOR
+  mono_ns=46178544913,46178568822,46178569337,46178569533
+     5    40   17         5       5    0.000     0.029   OK          OK        MONITOR
+  mono_ns=46377629267,46377657417,46377657668,46377657867
+     6    98   42         6       6    3.029     3.070   OK          OK        FLOOD ALERT
+  mono_ns=46578427551,46578468103,46581496630,46581497171
+     7    42   19         7       7    0.000     0.031   OK          OK        MONITOR
+  mono_ns=46777770045,46777801002,46777801296,46777801490
+     8    43   20         8       8    0.000     0.027   OK          OK        MONITOR
+  mono_ns=46978004254,46978031090,46978031413,46978031661
+     9   101   42         9       9    3.032     3.076   OK          OK        FLOOD ALERT
+  mono_ns=47178082323,47178125679,47181157590,47181158541
+    10    45   12        10      10    0.000     0.024   OK          OK        MONITOR
+  mono_ns=47378135185,47378158578,47378158830,47378159076
+    11    46   13        11      11    0.000     0.025   OK          OK        MONITOR
+  mono_ns=47578367427,47578391877,47578392202,47578392442
+    12    92   42        12      12    3.758     3.796   OK          OK        FLOOD ALERT
+  mono_ns=47778769824,47778806674,47782564958,47782566176
+RESULT samples=12 torn=0 deadline_misses=0 alerts=4 max_response_ms=3.796

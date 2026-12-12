@@ -1,0 +1,30 @@
+Raw traceprinter excerpts: first stressed sample (#3) of each 12-sample traced run, Mohammed's VM, 12 Dec 2026.
+Edge-process thread roles (base FIFO priority): tid 5 actuator 24, tid 4 load 18, tid 2 sensor 16, tid 3 archiver 12, tid 1 dispatcher 10.
+Only kernel events for the edge process and its mutex calls are shown (CLOCK_TIME busy-loop calls omitted).
+
+===== baseline.kev  (edge pid 3391514, decoded line 21828)
+t:0x1cc5613c CPU:00 THREAD          :THREADY            pid:3391514 tid:3 priority:12 policy:1
+                     owner:-4
+t:0x1cc56de4 CPU:00 THREAD          :THREADY            pid:3391514 tid:4 priority:18 policy:1
+t:0x1cc57630 CPU:00 KER_CALL        :SYNC_MUTEX_LOCK/80
+                     owner:1075445763
+t:0x1cc58d1c CPU:00 THREAD          :THMUTEX            pid:3391514 tid:5 priority:24 policy:1
+t:0x1cc58ef0 CPU:00 THREAD          :THRUNNING          pid:3391514 tid:4 priority:18 policy:1
+
+===== lock-only.kev  (edge pid 3440666, decoded line 23682)
+t:0x4ace0518 CPU:00 THREAD          :THREADY            pid:3440666 tid:3 priority:12 policy:1
+                     owner:-4
+t:0x4ace1130 CPU:00 THREAD          :THREADY            pid:3440666 tid:4 priority:18 policy:1
+t:0x4ace18ec CPU:00 KER_CALL        :SYNC_MUTEX_LOCK/80
+                     owner:1703939
+t:0x4ace2e28 CPU:00 THREAD          :THMUTEX            pid:3440666 tid:5 priority:24 policy:1
+t:0x4ace3068 CPU:00 THREAD          :THRUNNING          pid:3440666 tid:4 priority:18 policy:1
+
+===== resolved.kev  (edge pid 3489818, decoded line 21626)
+                     owner:-4
+t:0x7993745f CPU:00 THREAD          :THREADY            pid:3489818 tid:4 priority:18 policy:1
+t:0x79937d3b CPU:00 KER_CALL        :SYNC_MUTEX_LOCK/80
+                     owner:1075445763
+t:0x799394db CPU:00 THREAD          :THREADY            pid:3489818 tid:3 priority:24 policy:1
+t:0x799399a3 CPU:00 THREAD          :THMUTEX            pid:3489818 tid:5 priority:24 policy:1
+t:0x79939ae7 CPU:00 THREAD          :THRUNNING          pid:3489818 tid:3 priority:24 policy:1

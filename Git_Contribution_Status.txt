@@ -1,0 +1,10 @@
+SCSE3143-05 | SegFlood, Group 10
+The team exchanged the project and test results as files. The available project and handoff contain no shared Git history from which to calculate commit balance.
+
+Fiyandha Ceyllo Fathurrahman
+Original source package and QNX setup with Codex assistance, initial tests, slides, baseline recording, closing remarks and forum link. The report revision includes an additional Codex-assisted CPU profile on this VM.
+
+Mohammed Mohsen Mohammed Al-Sakkaf
+Second QNX setup, five 100-sample batches per mode, trace analysis and timing scripts with Claude Code assistance, lock-only and resolved demonstrations, video assembly and handoff.
+
+Both VMs contributed logs and kernel traces. The report lists individual contributions and AI assistance.

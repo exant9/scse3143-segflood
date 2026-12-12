@@ -1,0 +1,19 @@
+Collected: 2026-12-12 06:32:26 +08:00 by Collect-MyEvidence.ps1 (Mohammed's PC)
+Host: AMD Ryzen 5 3600 6-Core Processor              , Microsoft Windows NT 10.0.26300.0, VirtualBox 7.2.22r175245, Hyper-V/VBS present
+SDK: %USERPROFILE%\qnx800 (SDP 8.0, microkernel.core 2.8.0.00047), binary SHA-256 0BC4D88B35F899D513D9141C70A60813905FDDCEB40A8979E02E2BB229F1A91D
+--- guest
+QNX scse3143-flood 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+CPU:X86_64 Release:8.0.0  FreeMem:862MB/1023MB BootTime:Dec 11 22:27:55 UTC 2026
+Processes: 24, Threads: 98
+Processor1: 8848946 AMD-Zen2-Ryzen-3xxx Stepping 0 3583MHz FPU
+
+     pid    ppid name                                                                             prio
+       1       1 /proc/boot/procnto-smp-instr                                                       0f
+       1       1 /proc/boot/procnto-smp-instr                                                     255i
+--- VirtualBox VM
+name="scse3143-flood"
+memory=1024
+cpus=1
+paravirtprovider="kvm"
+VMState="running"
+nic1="nat"
